@@ -1,12 +1,22 @@
-import React from "react";
+import { ArrowUpRight, Globe } from "lucide-react";
 
 export function Header() {
   return (
-    <header className="w-full py-8 px-6 md:px-12 border-b border-black">
-      <div className="max-w-7xl mx-auto flex justify-between items-center">
-        <div className="font-['Inter'] font-normal text-lg md:text-xl tracking-tight">
-          <span className="block font-bold">Around The Web</span>
-        </div>
+    <header>
+      <h1 className="masthead">
+        <Globe className="globe" aria-hidden="true" />
+        Around the Web
+      </h1>
+      <div className="intro">
+        <p>
+          Things to read and watch from across the internet, curated by{" "}
+          <a href="https://www.bifarin.me" target="_blank" rel="noopener noreferrer">
+            Olatomiwa Bifarin
+          </a>.
+        </p>
+        <a className="mono" href="https://www.epistemeengine.com/" target="_blank" rel="noopener noreferrer">
+          Visit blog <ArrowUpRight aria-hidden="true" />
+        </a>
       </div>
     </header>
   );
